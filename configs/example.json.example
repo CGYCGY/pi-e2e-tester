@@ -27,7 +27,7 @@
   "_icons_note": "Per-platform glyph in the status widget. Emoji by default; set to ASCII (e.g. \"android\": \"AND\") on terminals without emoji support.",
 
   "hub": {
-    "model": "openai/gpt-6.1-sol",
+    "model": "openai/gpt-6.2-sol",
     "thinking": "high"
   },
   "_hub_note": "Hub orchestrates + judges verdicts, so a high reasoning tier fits. Any model id your pi install is configured for.",
